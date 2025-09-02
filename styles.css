@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f6f7fb;
+  color: #222;
+}
+header {
+  background: #003366;
+  color: #fff;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+nav {
+  margin-top: 1rem;
+}
+nav a {
+  color: #fff;
+  margin: 0 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+section {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.case-study {
+  margin-bottom: 2rem;
+}
+.case-study h3 {
+  margin-top: 0;
+  color: #003366;
+}
+.case-study a {
+  color: #0066cc;
+}
+form label {
+  display: block;
+  margin: 1rem 0 0.5rem;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  background: #003366;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+button:hover {
+  background: #00509e;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #eaeaea;
+  margin-top: 2rem;
+}
+@media (max-width: 600px) {
+  section {
+    padding: 1rem;
+  }
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+}
